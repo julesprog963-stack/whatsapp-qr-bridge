@@ -1,0 +1,7 @@
+{
+  "port": 8078,
+  "apiToken": "REEMPLAZA_CON_UN_TOKEN_SEGURO_IGUAL_AL_DE_ODOO",
+  "odooUrl": "http://127.0.0.1:8069/pos_encargos/whatsapp/qr_reply",
+  "companyName": "Mi Empresa",
+  "companyLogo": ""
+}
